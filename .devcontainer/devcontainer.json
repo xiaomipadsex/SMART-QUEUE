@@ -1,0 +1,16 @@
+{
+  "name": "Smart-Healthcare Next.js (with Postgres)",
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "workspace",
+  "workspaceFolder": "/workspace",
+  "shutdownAction": "stopCompose",
+  "extensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ms-azuretools.vscode-docker",
+    "ms-vscode.vscode-typescript-next"
+  ],
+  "forwardPorts": [3000, 5432],
+  "postCreateCommand": "npm install || true",
+  "remoteUser": "vscode"
+}
